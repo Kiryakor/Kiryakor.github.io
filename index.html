@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wordly — Kirill Korniushchenkov</title>
+  <meta name="description" content="Official developer page for Wordly, a five-letter word game for iOS and Android.">
+  <style>
+    :root { color-scheme: light; --ink:#17233f; --muted:#64708a; --accent:#4cae63; --bg:#f5f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+    main { max-width:760px; margin:0 auto; padding:72px 24px; }
+    .mark { display:inline-grid; grid-template-columns:repeat(5,38px); gap:8px; margin-bottom:28px; }
+    .mark span { height:38px; border-radius:9px; background:#dfe5ef; }
+    .mark span:nth-child(1), .mark span:nth-child(3), .mark span:nth-child(5) { background:var(--accent); }
+    h1 { font-size:clamp(38px,8vw,64px); line-height:1; margin:0 0 14px; letter-spacing:-.04em; }
+    .lead { color:var(--muted); font-size:20px; line-height:1.5; margin:0 0 38px; }
+    .card { background:white; border:1px solid #e3e8f1; border-radius:22px; padding:24px; margin:16px 0; box-shadow:0 8px 30px rgba(24,39,75,.05); }
+    h2 { font-size:21px; margin:0 0 8px; } p { line-height:1.6; margin:7px 0; color:var(--muted); }
+    a { color:#2264d1; text-decoration:none; font-weight:600; } a:hover { text-decoration:underline; }
+    footer { margin-top:34px; font-size:14px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-label="Wordly"><span></span><span></span><span></span><span></span><span></span></div>
+    <h1>Wordly</h1>
+    <p class="lead">A simple five-letter word game by Kirill Korniushchenkov.</p>
+    <section class="card">
+      <h2>Privacy</h2>
+      <p>Read the full privacy policy on GitHub.</p>
+      <a href="https://github.com/Kiryakor/2048#privacy-policy">Privacy policy →</a>
+    </section>
+    <section class="card">
+      <h2>Advertising</h2>
+      <p>Advertising seller information for Wordly is published in the standard app-ads.txt file.</p>
+      <a href="./app-ads.txt">View app-ads.txt →</a>
+    </section>
+    <footer>© 2026 Kirill Korniushchenkov · <a href="mailto:kira_001@mail.ru">Contact developer</a></footer>
+  </main>
+</body>
+</html>
